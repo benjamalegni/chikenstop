@@ -26,9 +26,9 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        className={`${geistSans.variable} ${geistMono.variable} antialiased gap-4`}
       >
-        <header className="bg-[var(--color-accent-secondary)] text-[var(--color-accent-primary)] p-4">
+        <header className="text-[var(--color-accent-secondary)] bg-[var(--color-accent-primary)] text-2xl p-4 py-2">
           <Link href="/">
             CHIKEN STOP
           </Link>

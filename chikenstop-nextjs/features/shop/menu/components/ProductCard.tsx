@@ -5,8 +5,8 @@ import { useState } from "react";
 export default function ProductCard({ item }: { item: MenuItem }) {
     const [active, setActive] = useState<boolean>(false);
     const TIMEOUT_MS = 200;
-    const notActiveClass = `menu-page__item relative flex h-44 w-full items-stretch gap-3 overflow-hidden rounded-sm border border-[var(--color-accent-secondary)] bg-[var(--color-accent-primary)] text-[var(--color-accent-secondary)] transition-shadow duration-${TIMEOUT_MS} hover:shadow-xl hover:[--tw-shadow-color:var(--color-accent-secondary)]`;
-    const activeClass = `menu-page__item relative flex h-44 w-full items-stretch gap-3 overflow-hidden rounded-sm border border-[var(--color-accent-secondary)] bg-[var(--color-accent-primary)] text-[var(--color-accent-secondary)] transition-shadow duration-${TIMEOUT_MS} hover:shadow-xl hover:[--tw-shadow-color:var(--color-accent-secondary)] shadow-xl [--tw-shadow-color:var(--color-accent-secondary)]`;
+    const notActiveClass = `menu-page__item relative flex h-44 w-full items-stretch gap-3 overflow-hidden rounded-sm border border-[var(--color-accent-secondary)] bg-[var(--color-accent-primary)] text-[var(--color-accent-secondary)] transition-shadow duration-${TIMEOUT_MS} hover:shadow-md hover:[--tw-shadow-color:var(--color-accent-secondary)]`;
+    const activeClass = `menu-page__item relative flex h-44 w-full items-stretch gap-3 overflow-hidden rounded-sm border border-[var(--color-accent-secondary)] bg-[var(--color-accent-primary)] text-[var(--color-accent-secondary)] transition-shadow duration-${TIMEOUT_MS} hover:shadow-md hover:[--tw-shadow-color:var(--color-accent-secondary)] shadow-md [--tw-shadow-color:var(--color-accent-secondary)]`;
 
 
     function activateClass(TIMEOUT_MS: number){
